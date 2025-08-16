@@ -1,0 +1,26 @@
+# Core scraping
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+html5lib>=1.1
+
+# Date parsing
+python-dateutil>=2.9.0.post0
+dateparser>=1.2.0
+
+# PDF parsing
+pypdf>=5.0.1
+
+# DB and models
+SQLAlchemy>=2.0.32
+
+# Web app
+Flask>=3.0.3
+Jinja2>=3.1.4
+
+# Optional LLM summarization
+openai>=1.42.0
+python-dotenv>=1.0.1
+
+# Optional dynamic pages (you can enable later)
+selenium>=4.22.0
